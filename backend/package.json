@@ -7,8 +7,8 @@
     "node": ">=18.0.0"
   },
   "scripts": {
-    "start": "node init && node app.js",
-    "dev": "node init && node app.js",
+    "start": "node app.js",
+    "dev": "node app.js",
     "seed": "node src/utils/seedPlans.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
